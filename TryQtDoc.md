@@ -1,11 +1,11 @@
 **Building application with Qt Creator GUI For CompuLab boards**
 
-# 1) First installtion and Qt definitions. 
+# 1) First installation and Qt definitions. 
 General : The procedure i general is :
-- Build the ARM environment on your desktop
-- Configure the Qt tool
-	- Define the tools (compiler, qmake, etc.)
-	- Define a “Kit” (a collection of tools)
+* - Build the ARM environment on your desktop
+* - Configure the Qt tool
+1. 	- Define the tools (compiler, qmake, etc.)
+1. 	- Define a “Kit” (a collection of tools)
 These steps are required only once.
 
 Now you can open any project, and build it, by defining it to use the Kit you defined.
