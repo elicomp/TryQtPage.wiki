@@ -1,5 +1,5 @@
 **Building application with Qt Creator GUI For CompuLab boards**
-
+***
 # 1) First installation and Qt definitions. 
 General : The procedure i general is :
 * Build the ARM environment on your desktop
@@ -10,6 +10,10 @@ These steps are required only once.
 
 Now you can open any project, and build it, by defining it to use the Kit you defined.
 1.1) The first step is to build and install the compuLan-Qt-build environment. Do Installation as defined in :
+
+[Installation instructions](https://github.com/compulab-yokneam/meta-compulab/tree/devel/recipes-bsp/images)
+
+
 https://github.com/compulab-yokneam/meta-compulab/tree/devel/recipes-bsp/images
 
 The following sections assume the installtion was as described above, and under /opt/fsl-imx-xwayland/4.14-sumo
@@ -29,6 +33,15 @@ qtcreator &
 2.2) Define the Compilers
 
 Go to Tools / Options / Kits / Compilers
+
+
+![Compilers page](https://pages.github.com/images/source-setting@2x.png)
+
+
+file:///home/eli/Pictures/Screenshot%20Kit.png
+
+https://pages.github.com/images/source-setting@2x.png
+
 
 
 - Press Add / Custom / GCC. Choose a name as you wish, and define the path
